@@ -1,0 +1,11 @@
+github_users:
+  - antoninclerc
+
+repo_description_lines_max: 2
+
+github_repos:
+  - antoninclerc/i-DEQ
+  - antoninclerc/HOT-POT
+  - alshedivat/al-folio
+  - ywq/S3-NeRF_Poster_LaTex
+  - kennethleungty/Neural-Network-Architecture-Diagrams
