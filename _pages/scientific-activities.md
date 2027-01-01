@@ -10,7 +10,8 @@ nav_order: 1
 ## Talks & Seminars
 
 - **Invited Talk** — *Séminaire à Lyon*, Lyon, France *(Oct. 2026)*  
-  *Titre de l'exposé* · [Slides]({{ '/assets/pdf/talk_Lyon.pdf' | relative_url }})
+  *i-DEQ: A stable inertial deep equilibrium model for
+image restoration* · [Slides]({{ '/assets/pdf/talk_Lyon.pdf' | relative_url }})
 
 ## Poster Presentations
 
