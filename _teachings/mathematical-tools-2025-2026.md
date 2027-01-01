@@ -1,7 +1,7 @@
 ---
 layout: course
-title: Mathematical Tools (4TPU101U)
-description: Foundational first-year mathematics tutorials (32h) covering functions, calculus, trigonometry, plane geometry, and first-order linear ODEs for Science & Technology undergraduates.
+title: Mathematical Tools
+description: "1st-year Undergraduate (L1 Science & Technology) — Université de Bordeaux. Foundational mathematics tutorials (32h) covering functions, calculus, trigonometry, plane geometry, and first-order linear ODEs."
 instructor:
 year: 2025
 term: Fall (S1)

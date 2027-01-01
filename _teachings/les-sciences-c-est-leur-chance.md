@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Science Outreach — "Les sciences, c'est leur chance"
-description: Six introductory classes on algorithms and programming using Thymio robots for elementary school students (CM1–CM2 / Grades 4–5).
+description: "Elementary School (CM1–CM2 / Grades 4–5) — Bordeaux, France. Six introductory classes on algorithms and programming using Thymio robots."
 instructor: Antonin Clerc
 year: 2026
 term: Spring

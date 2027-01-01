@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Algorithms and Programming (Python)
-description: Introduction to programming with Python — first-semester tutorials.
+description: "1st-year Preparatory Class (CPGE) — La Prépa des INP, Bordeaux. Introduction to programming with Python (first-semester tutorials)."
 instructor: Coralie Eyraud-Dubois (Module Coordinator)
 year: 2026
 term: Fall (S1)
@@ -45,7 +45,7 @@ schedule:
 
 ## Course Overview
 
-Teaching Assistant (leading one tutorial group) for the **Algorithms and Programming** course during Semester 1 (2026–2027) at **La Prépa des INP – Bordeaux**, co-taught with Coralie Eyraud-Dubois.
+Teaching Assistant (leading one tutorial group) for the **Algorithms and Programming** course (1st-year Preparatory Class / CPGE) during Semester 1 (2026–2027) at **La Prépa des INP – Bordeaux**, co-taught with Coralie Eyraud-Dubois.
 
 - **Format:** 17 tutorial sessions (1h20 each) and 2 one-hour written exams
 - **Language:** Python

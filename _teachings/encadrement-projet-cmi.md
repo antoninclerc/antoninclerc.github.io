@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Research Project Supervision — L1 Mathematics (CMI OSIA)
-description: 'Supervision of three first-year undergraduate students on the science popularization project "Medical Imaging: From MRI Physics to the Mathematical Problem".'
+description: '1st-year Undergraduate (L1 Mathematics, CMI OSIA) — Université de Bordeaux. Supervision of three students on the science popularization project "Medical Imaging: From MRI Physics to the Mathematical Problem".'
 instructor: Jérémie Bigot (Module Coordinator)
 year: 2026
 term: Fall (Oct. 2026 – Jan. 2027)

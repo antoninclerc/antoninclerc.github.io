@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /repositories/
-title: repositories
+title: Repositories
 description: Open-source code and repositories associated with my research publications.
 nav: true
 nav_order: 3

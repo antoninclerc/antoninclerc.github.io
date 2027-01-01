@@ -1,7 +1,7 @@
 ---
 layout: course
 title: Science Outreach — "La main à la pâte"
-description: Eleven experimental science workshops on the digestive and respiratory systems for a bilingual French–German elementary class (CM2 / Grade 5).
+description: "Elementary School (CM2 / Grade 5, bilingual French–German class) — Nancy, France. Eleven experimental science workshops on the digestive and respiratory systems."
 instructor: Antonin Clerc
 year: 2022
 term: 2022–2023

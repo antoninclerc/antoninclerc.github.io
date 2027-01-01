@@ -1,6 +1,6 @@
 cv:
   name: Antonin Clerc
-  label: PhD Candidate in Applied Mathematics -- Medical Imaging
+  label: PhD Candidate in Applied Mathematics for Medical Imaging
   email: first.last_at_math.u-bordeaux.fr
   location: Talence, France
   image: ""
@@ -29,9 +29,9 @@ cv:
         highlights:
           - "Research teams: CSM and MONC"
           - "Topic: Model-based reconstruction methods for compressed-sensing MRI reconstruction."
+          - "Supervisors: Nicolas Papadakis and Baudouin Denis de Senneville"
           - "Optimization: Plug-&-Play, Deep Equilibrium Networks, unrolled architectures, and Flow-Matching for inverse problems."
           - "MRI reconstruction: Compressed sensing, parallel imaging, and low-field MRI."
-          - "Supervisors: Nicolas Papadakis and Baudouin Denis de Senneville"
 
       - institution: Université Paris-Saclay
         location: Paris-Saclay, France
@@ -66,7 +66,7 @@ cv:
         start_date: 2020-09
         end_date: 2022-06
 
-    Experience:
+    Research Experience:
       - company: Technische Universität Berlin
         position: "Research — Master's Thesis Project"
         location: Berlin, Germany
@@ -104,6 +104,7 @@ cv:
         highlights:
           - Modeled the emergence of allometries in ecosystems within an adaptive dynamics framework; reduced the model and ran numerical simulations of a PDE system.
 
+    Professional Experience:
       - company: GRADeS Pays de la Loire
         position: Internship and Fixed-Term Contract
         location: Nantes, France
@@ -113,7 +114,7 @@ cv:
           - Wrote test specifications and conducted testing for the Parcours platform.
           - Contributed to e-health project management, including user training and support, platform development, and platform data analysis.
 
-    Volunteer:
+    Responsibilities & Service:
       - company: Université de Bordeaux
         position: PhD Student Representative (Institutional Service)
         location: Bordeaux, France
@@ -134,90 +135,51 @@ cv:
       - company: Association Lambda (IMB PhD Student Association)
         position: Treasurer
         location: Bordeaux, France
+        start_date: 2026-09
+        end_date: 2027-09
         highlights:
           - Organizing PhD scientific seminars and community events within the laboratory.
 
       - company: Student Union (BDE)
         position: International Relations
         location: Nancy, France
+        start_date: 2023-04
+        end_date: 2024-04
         summary: "3 cohorts, ~450 students"
         highlights:
           - Managed the international hub (welcoming international students, organizing a trip to Paris and multiple cultural events); co-organized large-scale student events and pitches with the union (300–600 participants).
 
-      - company: Science Outreach
-        position: Elementary School Science Workshops (Grades 4–5)
-        location: Bordeaux & Nancy, France
-        start_date: 2022-09
-        end_date: 2026-04
-        highlights:
-          - "'Les sciences, c'est leur chance' (Feb.–Apr. 2026, Bordeaux): Six hands-on workshops on algorithms and programming using Thymio educational robots."
-          - "'La main à la pâte' (Sep. 2022–Jun. 2023, Nancy): 11 hands-on science sessions on the digestive and respiratory systems for a French–German class."
-
-      - company: PSSM France & Awareness Team
-        position: Mental Health First Aid (PSSM, 14h) & Peer Support
-        location: Bordeaux & Nancy, France
-        start_date: 2026
-        end_date: 2026
+      - company: Awareness Team
+        position: Peer Support & Prevention
+        location: Bordeaux/Nancy, France
+        start_date: 2023-06
+        end_date: 2024-06
         highlights:
           - Peer listening, prevention campaigns (STI/VSS), and weekly student support sessions.
 
-    Publications:
-      - title: "RAM-i-DEQ: Physics-Informed Warm-Starting of Deep Equilibrium Models for Accelerated MRI Reconstruction"
-        authors:
-          - A. Clerc
-          - B. Denis de Senneville
-          - N. Papadakis
-        publisher: Submitted to MIDL 2027 (Preprint)
-        releaseDate: 2026-12
-        url: https://arxiv.org/abs/2612.14418
-        summary: "arXiv:2612.14418"
-
-      - title: "i-DEQ: A Stable Inertial Deep Equilibrium Model for Image Restoration"
-        authors:
-          - A. Clerc
-          - M. Renaud
-          - B. Denis de Senneville
-          - N. Papadakis
-        publisher: Accepted at NeurIPS 2026
-        releaseDate: 2026-05
-        url: https://arxiv.org/abs/2605.19705
-        summary: "arXiv:2605.19705"
-
-      - title: "Reinterpreting EMML as Mirror Descent for Constrained Maximum Likelihood Estimation"
-        authors:
-          - A. Clerc
-          - S. Martin
-          - N. Papadakis
-          - G. Steidl
-        publisher: Accepted at EUSIPCO 2026
-        releaseDate: 2026-02
-        url: https://arxiv.org/abs/2602.13063
-        summary: "arXiv:2602.13063"
-
-      - title: "HOT-POT: Optimal Transport for Sparse Stereo Matching"
-        authors:
-          - A. Clerc
-          - M. Quellmalz
-          - M. Piening
-          - P. Flotho
-          - G. Kornhardt
-          - G. Steidl
-        publisher: Journal of Mathematical Imaging and Vision, 68(4)
-        releaseDate: 2026-08
-        url: http://dx.doi.org/10.1007/s10851-026-01336-3
-
     Skills:
-          - name: Programming
-            icon: fa-solid fa-code
-            keywords: "Python, PyTorch, POT, MATLAB, R"
+      - name: "Computer Science — Programming"
+        icon: fa-solid fa-code
+        keywords: "Python, PyTorch, POT, MATLAB, R"
 
-          - name: Scientific Software
-            icon: fa-solid fa-square-root-variable
-            keywords: "Mathematica, Code_Aster (EDF R&D)"
+      - name: "Computer Science — Scientific Software"
+        icon: fa-solid fa-square-root-variable
+        keywords: "Mathematica, Code_Aster (EDF R&D)"
 
-          - name: Tools
-            icon: fa-solid fa-terminal
-            keywords: "Git, SSH"
+      - name: "Computer Science — Tools"
+        icon: fa-solid fa-terminal
+        keywords: "Git, SSH"
+
+    Certificates:
+      - name: University Teaching Training (20h)
+        date: 2026-07
+        issuer: Université de Bordeaux
+        icon: fa-solid fa-chalkboard-user
+
+      - name: Mental Health First Aid — PSSM (14h)
+        date: 2026-01
+        issuer: PSSM France
+        icon: fa-solid fa-hand-holding-heart
 
     Languages:
       - name: French
@@ -228,14 +190,3 @@ cv:
 
       - name: German
         summary: "C1 spoken/written, B2 listening (Goethe-Zertifikat, 2024)"
-
-    Certificates:
-      - name: University Teaching Training (20h)
-        date: 2026-07-01
-        issuer: Université de Bordeaux
-        icon: fa-solid fa-chalkboard-user
-
-      - name: Mental Health First Aid (PSSM, 14h)
-        date: 2026-01-01
-        issuer: PSSM France
-        icon: fa-solid fa-hand-holding-heart

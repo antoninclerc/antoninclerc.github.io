@@ -1,7 +1,7 @@
 ---
 layout: course
 title: 'Personalized Tutoring: Mathematics (S2)'
-description: Second-semester intensive calculation practice designed to build fluency and automaticity. Syllabus and schedule coming soon.
+description: "1st-year Preparatory Class (CPGE) — La Prépa des INP, Bordeaux. Second-semester intensive calculation practice designed to build fluency and automaticity. Syllabus and schedule coming soon."
 instructor: Emmanuel Montaut (Module Coordinator)
 year: 2027
 term: Spring (S2)

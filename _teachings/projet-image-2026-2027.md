@@ -1,7 +1,7 @@
 ---
 layout: course
 title: "Image Processing Project"
-description: "Upcoming 2027 tutorials/project supervision (10h TD). Detailed syllabus and description coming soon."
+description: "Université de Bordeaux (4TMS819U) — Upcoming 2027 tutorials/project supervision (10h TD). Detailed syllabus and description coming soon."
 instructor: Camille Castera (Module Coordinator)
 year: 2027
 term: Spring (2027)
