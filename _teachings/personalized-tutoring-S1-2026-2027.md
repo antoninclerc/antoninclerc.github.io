@@ -1,7 +1,7 @@
 ---
 layout: course
 title: 'Personalized Tutoring: Mathematics (S1)'
-description: "1st-year Preparatory Class (CPGE) — La Prépa des INP, Bordeaux. Intensive calculation practice designed to help first-semester students build fluency and automaticity in core algebraic and analytical techniques."
+description: "1st-year Preparatory Class (CPGE) — Tutoring / Practice Sessions (TD), La Prépa des INP, Bordeaux. Intensive calculation practice to build fluency in core algebraic and analytical techniques."
 instructor: Emmanuel Montaut (Module Coordinator)
 year: 2026
 term: Fall (S1)
